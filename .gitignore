@@ -1,0 +1,9 @@
+# Runtime output, recreated on every run - never commit.
+logs/
+backups/
+
+# Nothing else in this tool is generated:
+#   KBS-ON.cmd / KBS-OFF.cmd   required (launchers)
+#   scripts\*.ps1              required (the actual logic - %~dp0scripts\...)
+#   drivers\scpvbus\*          required (offline restore of the ScpVBus package)
+#   README.txt                 required (docs)
